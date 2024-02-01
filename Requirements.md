@@ -7,8 +7,8 @@
     - FR3.2) The event registration system shall require passwords to contain at least one letter, at least one digit, and at least one special character.
     - FR3.3) The event registration application shall record the date of registration for all new users.
 - FR4) The event registration system shall allow users to schedule events.
-    - FR4.1) The event registration system shall allow users to schedule an in-person event by specifying a name, an optional description, a date, a start time, an optional end time, a location, and an optional registration limit.
-    -  FR4.2) The event registration system shall allow users to schedule an online event by specifying a name, an optional description, a date, a start time, an optional end time, a URL, and an optional registration limit.
+    - FR4.1) The event registration system shall allow users to schedule an in-person event by specifying a name, a date, a start time, an optional end time, a location, and an optional registration limit.
+    -  FR4.2) The event registration system shall allow users to schedule an online event by specifying a name, a date, a start time, an optional end time, a URL, and an optional registration limit.
 - FR6) The event registration system shall allow users to view events.
 	- FR6.1) The event registration system shall allow users to view the complete list of events. For each event, the name, date, registration limit, and current number of registrants shall be displayed.
 	- FR6.2) The event registration system shall allow users to filter the list of events by name.
